@@ -1,5 +1,5 @@
 // ============================================
-//NOVA TRADING BOT — COMPLETE UPDATED VERSION
+//Maestro One — COMPLETE UPDATED VERSION
 // Jupiter V6 + Multi-Wallet + 2.5% SOL Commission (normal address)
 // Sniper TP/SL + Trade History + PNL + Referrals + Admin Broadcast
 // ============================================
@@ -1138,7 +1138,7 @@ async function showMainMenu(ctx, edit = false) {
       feeNote = '\n💎 *Trade with low fees* — Use referral link';
     }
     
-    const message = `🚀Welcome to Nova - the Fastest All-In-One Trading Platform. 🚨 Real-time pump detection
+    const message = `🚀Welcome to Maesteo One  - the Fastest All-In-One Trading Platform. 🚨 Real-time pump detection
 💳 Instant wallet alerts
 🎯 Auto TP/SL management
 🤖 Smart trade execution
